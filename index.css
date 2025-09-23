@@ -1,0 +1,55 @@
+h1 {
+  color: silver;
+  font-size: 60px;
+}
+.price {
+  font-style: italic;
+  font-size: 25px;
+  color: green;
+}
+.product_style {
+  margin: 20px 0;
+  padding: 30px;
+  border: 2px solid gray;
+  border-radius: 2rem;
+  background: whitesmoke;
+  width: 60ch;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #eee;
+  padding: 1rem;
+}
+p {
+  font-family: sans-serif;
+}
+.product_style .name,
+.product_style .description,
+.product_style .price {
+  margin-bottom: 0.25rem;
+}
+.product_style .price {
+  font-family: serif;
+  font-size: 2rem;
+  color: green;
+}
+.product_style .price s {
+  font-size: 1.5rem;
+  color: #6a6a6a;
+}
+.product_style .add_to_cart {
+  background: #3f7d42;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 1.5ch;
+  width: 100%;
+}
+.product_style .add_to_cart:hover {
+  cursor: pointer;
+  background: #296957;
+}
